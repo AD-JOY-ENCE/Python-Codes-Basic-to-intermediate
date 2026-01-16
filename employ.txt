@@ -1,0 +1,5 @@
+Employee Information:
+Name: John Doe
+Age: 30
+Position: Software Engineer
+Salary: $80,000
